@@ -145,7 +145,6 @@ export default function Home() {
       {/* Services preview */}
       <section className="py-16 md:py-20 bg-cream">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
-          <p className="text-xs font-semibold tracking-widest uppercase text-accent mb-3">Our Services</p>
           <h2 className="text-3xl md:text-4xl font-bold text-navy mb-4" style={{ fontFamily: 'var(--font-display)' }}>
             CLEAN COATS. CALM PUPS.
           </h2>
@@ -207,7 +206,6 @@ export default function Home() {
       {/* Testimonials */}
       <section className="py-16 md:py-20 bg-cream">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
-          <p className="text-xs font-semibold tracking-widest uppercase text-accent mb-3">Reviews</p>
           <h2 className="text-3xl md:text-4xl font-bold text-navy mb-10" style={{ fontFamily: 'var(--font-display)' }}>
             WHAT PET OWNERS SAY.
           </h2>
