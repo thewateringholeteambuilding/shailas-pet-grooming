@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shailas-pet-grooming-demo.thewateringhole.com/sitemap.xml
